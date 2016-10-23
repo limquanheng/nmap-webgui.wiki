@@ -2,7 +2,12 @@ Welcome to the nmap-webgui wiki!
 
 Original Code by https://github.com/savon-noir/nmap-webgui, with the ability to add nmap scans.
 
-Added a simple network graph representation, powered by d3.js. Graphs can be accessed from 2 locations, 
+Remember to create user directly on Mongodb!
+
+
+
+
+Various debugs, added a simple network graph representation, powered by d3.js. Graphs can be accessed from 2 locations, 
 
 ![3](https://cloud.githubusercontent.com/assets/5868501/19626804/560250f6-996b-11e6-8687-1f7a68e5b9ee.png)
 
