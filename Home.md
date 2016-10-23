@@ -7,13 +7,13 @@ Remember to create user directly on Mongodb!
 
 
 
-Various debugs, added a simple network graph representation, powered by d3.js. Graphs can be accessed from 2 locations, 
+Various debugs, added a simple network graph representation, powered by d3.js. Graphs can be accessed from 2 locations, The tasks page, on the details button and the compare tab.
 
 ![3](https://cloud.githubusercontent.com/assets/5868501/19626804/560250f6-996b-11e6-8687-1f7a68e5b9ee.png)
 
-The tasks page, on the details button.
-
 ![1](https://cloud.githubusercontent.com/assets/5868501/19626805/5627ea82-996b-11e6-8651-d31a8d10dd24.png)
+
+Scans are done with Celery, with rabbitMQ for updating status.
 
 In addition to the details accordion, open and filtered ports are displayed below as a network graph. Joining line thickness varies according to the state of the port (open/filtered)
 
